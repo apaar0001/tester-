@@ -1,0 +1,12 @@
+To see the available options of parameters, type flag -h.
+[ConsistencyTest] FATAL: Unhandled exception from generated ConcurrentDataStructure:
+java.lang.NoClassDefFoundError: org/apache/commons/cli/ParseException
+	at gnu.getopt.Getopt.<init>(Getopt.java:16)
+	at com.example.test.ConsistencyTest.InitializeTest(ConsistencyTest.java:90)
+	at com.example.test.ConsistencyTest.main(ConsistencyTest.java:349)
+Caused by: java.lang.ClassNotFoundException: org.apache.commons.cli.ParseException
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	... 3 more
+Sanity Test Failed
